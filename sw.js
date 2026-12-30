@@ -1,5 +1,5 @@
-const C="sabaq-c75e2b41fc";
-const F=["./","./app.css","./app.js","./icon-192.png","./icon-512.png","./index.html","./licenses.txt","./manifest.webmanifest","./ort/ort-wasm-simd-threaded.jsep.mjs","./ort/ort-wasm-simd-threaded.jsep.wasm","./scheherazade-new-arabic-400-normal-OIWWC56W.woff2","./scheherazade-new-extra-400-normal-EDBVSD4L.woff2","./scheherazade-new-latin-400-normal-FJHCDNMC.woff2","./scheherazade-new-latin-ext-400-normal-4SI6AAKG.woff2"];
+const C="sabaq-8474f15f2b";
+const F=["./","./app.css","./app.js","./ibm-plex-sans-latin-400-normal-B6GFMFE7.woff2","./ibm-plex-sans-latin-500-normal-SY6EL67H.woff2","./ibm-plex-sans-latin-600-normal-WT3VNU3V.woff2","./icon-192.png","./icon-512.png","./index.html","./licenses.txt","./manifest.webmanifest","./ort/ort-wasm-simd-threaded.jsep.mjs","./ort/ort-wasm-simd-threaded.jsep.wasm","./scheherazade-new-arabic-600-normal-FPP2JATV.woff2","./scheherazade-new-extra-600-normal-RIWIAQYL.woff2","./scheherazade-new-latin-600-normal-PA53R5UZ.woff2","./scheherazade-new-latin-ext-600-normal-G2Y5TY5E.woff2"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("sabaq-")&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{if(e.request.method!=="GET"||new URL(e.request.url).origin!==location.origin)return;e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request)))});
