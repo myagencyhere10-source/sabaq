@@ -165,3 +165,4 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ONNX Runtime: MIT License, Copyright (c) Microsoft Corporation
 Indo-Pak text: DigitalKhatt (https://github.com/DigitalKhatt/digitalkhatt-js), MIT License
+Surah names: quran-meta, MIT License
