@@ -1,4 +1,4 @@
-const C="sabaq-d90fb8c130";
+const C="sabaq-f9cfa1fef4";
 const F=["./","./app.css","./app.js","./ibm-plex-sans-latin-400-normal-B6GFMFE7.woff2","./ibm-plex-sans-latin-500-normal-SY6EL67H.woff2","./ibm-plex-sans-latin-600-normal-WT3VNU3V.woff2","./ibm-plex-sans-latin-700-normal-7635RSSM.woff2","./icon-192.png","./icon-512.png","./index.html","./licenses.txt","./manifest.webmanifest","./ort/ort-wasm-simd-threaded.jsep.mjs","./ort/ort-wasm-simd-threaded.jsep.wasm","./scheherazade-new-arabic-600-normal-FPP2JATV.woff2","./scheherazade-new-extra-600-normal-RIWIAQYL.woff2","./scheherazade-new-latin-600-normal-PA53R5UZ.woff2","./scheherazade-new-latin-ext-600-normal-G2Y5TY5E.woff2","./worker.js"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("sabaq-")&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
