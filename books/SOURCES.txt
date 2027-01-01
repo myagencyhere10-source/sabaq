@@ -1,0 +1,37 @@
+Quran translations and tafsir in this folder are from QuranEnc.com, unmodified.
+Terms: https://quranenc.com/en/home/api/
+
+== bengali_zakaria-1.1.1.json.gz
+QuranEnc.com; https://quranenc.com/en/browse/bengali_zakaria; version 1.1.1
+
+== english_saheeh-1.1.2.json.gz
+Translation Info:
+#---------------------------
+# Translation of the meanings of the Noble Qur'an
+# Language: English
+# Translation ID: english_saheeh
+# Source: https://quranenc.com
+# URL: https://quranenc.com/en/browse/english_saheeh
+# Last update: 2025-06-24 16:37:27 (v1.1.2-csv.1)
+# Check for updates: https://quranenc.com/check/english_saheeh/v1.1.2-csv.1
+# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!
+#---------------------------    
+
+== urdu_junagarhi-1.1.3.json.gz
+Translation Info:
+#---------------------------
+# Translation of the meanings of the Noble Qur'an
+# Language: Urdu
+# Translation ID: urdu_junagarhi
+# Source: https://quranenc.com
+# URL: https://quranenc.com/en/browse/urdu_junagarhi
+# Last update: 2025-08-13 14:37:29 (v1.1.3-csv.1)
+# Check for updates: https://quranenc.com/check/urdu_junagarhi/v1.1.3-csv.1
+# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!
+#---------------------------    
+
+== arabic_moyassar-1.0.1.json.gz
+QuranEnc.com; https://quranenc.com/en/browse/arabic_moyassar; version 1.0.1
+
+== arabic_mokhtasar-1.0.0.json.gz
+QuranEnc.com; https://quranenc.com/en/browse/arabic_mokhtasar; version 1.0.0
