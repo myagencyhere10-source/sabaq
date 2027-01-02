@@ -1,8 +1,11 @@
-Quran translations and tafsir in this folder are from QuranEnc.com, unmodified.
-Terms: https://quranenc.com/en/home/api/
+Quran translations and tafsir in this folder are free of charge and their text is unmodified.
+The source of each file is given below. QuranEnc.com terms: https://quranenc.com/en/home/api/
 
-== bengali_zakaria-1.1.1.json.gz
-QuranEnc.com; https://quranenc.com/en/browse/bengali_zakaria; version 1.1.1
+== bengali_muhiuddin-1.json.gz
+Bangla translation of the meanings of the Quran by Muhiuddin Khan.
+Source: Tanzil.net - https://tanzil.net/trans/  (updates are published there)
+Packaged from quran-json 3.1.2 by Risan Bagja Pradana (CC BY-SA 4.0); verse text unchanged, only regrouped by surah and verse.
+Tanzil terms of use: these translations are for non-commercial purposes only. Any other use needs permission from the translator or the publisher.
 
 == english_saheeh-1.1.2.json.gz
 Translation Info:
